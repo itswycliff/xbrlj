@@ -253,6 +253,10 @@ public final class Concept {
         this.labelMap.addAll(labelMap);
     }
 
+    public List<Reference> getReferences() {
+        return references;
+    }
+
     public void addReference(Reference reference) {
         if (Objects.isNull(this.references)) {
             this.references = new ArrayList<>();
